@@ -1,133 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 312" width="1000" height="312">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="312" viewBox="0 0 1000 312" role="img" aria-label="DIU Routine Scrapper — Flagship Python Automation">
   <defs>
-    <linearGradient id="cbg_diu" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#090d16"/>
-    </linearGradient>
-    <linearGradient id="scheduleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1e1b4b"/>
-      <stop offset="100%" stop-color="#0f172a"/>
-    </linearGradient>
-    <filter id="glowCard" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="4" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
+    <clipPath id="cclip"><rect x=".75" y=".75" width="998.5" height="310.5" rx="16"/></clipPath>
+    <radialGradient id="aura"><stop offset="0" stop-color="#a78bfa" stop-opacity=".18"/><stop offset=".6" stop-color="#22d3ee" stop-opacity=".06"/><stop offset="1" stop-color="#0d1117" stop-opacity="0"/></radialGradient>
+    <linearGradient id="topline" x1="0" x2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset=".6" stop-color="#22d3ee" stop-opacity=".6"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient>
   </defs>
+  <rect x=".75" y=".75" width="998.5" height="310.5" rx="16" fill="#0d1117"/>
+  <g clip-path="url(#cclip)">
+    <circle cx="860" cy="130" r="420" fill="url(#aura)"/>
+    <rect x="0" y="0" width="1000" height="2.5" fill="url(#topline)"/>
+  </g>
+  <circle cx="40" cy="44" r="4" fill="#a78bfa"/>
+  <text x="52" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#a78bfa" letter-spacing="1.2">FLAGSHIP · PYTHON AUTOMATION</text>
+  <text x="360" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#7d8590">likhsisout/DIU_Routine_Scrapper · v4.0.0</text>
 
-  <!-- Outer Frame with Subtle Breathing Neon Glow -->
-  <rect x="1" y="1" width="998" height="310" rx="16" fill="url(#cbg_diu)" stroke="#30363d" stroke-width="1.5"/>
-  <rect x="1" y="1" width="998" height="310" rx="16" fill="none" stroke="#a78bfa" stroke-width="1.5" opacity="0.2" filter="url(#glowCard)">
-    <animate attributeName="opacity" values="0.15;0.45;0.2;0.5;0.15" dur="4s" repeatCount="indefinite"/>
-  </rect>
+  <text x="36" y="96" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#f0f6fc">DIU Routine Scrapper</text>
+  <text x="36" y="128" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" fill="#a8b3bf">Multi-sheet Excel &amp; PDF class routine parser that emits clean, structured JSON.</text>
 
-  <!-- Left Content Area -->
-  <g transform="translate(36, 36)">
-    <!-- Category Tag with Live Pulsing Indicator -->
-    <g>
-      <rect width="240" height="24" rx="12" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.5"/>
-      <circle cx="14" cy="12" r="3.5" fill="#3ddc84" filter="url(#glowCard)">
-        <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
-      </circle>
-      <text x="130" y="16" fill="#c4b5fd" font-family="'SF Mono', Consolas, monospace" font-size="11" font-weight="600" text-anchor="middle">★ FLAGSHIP · ENGINE ACTIVE</text>
-    </g>
-
-    <!-- Title -->
-    <text x="0" y="65" fill="#f0f6fc" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="800">DIU Campus Schedule Parser</text>
-
-    <!-- Subtitle / Description -->
-    <text x="0" y="98" fill="#8b949e" font-family="system-ui, -apple-system, sans-serif" font-size="14">
-      <tspan x="0" dy="0">Smart multi-sheet Excel-to-JSON class schedule parser for Daffodil International University.</tspan>
-      <tspan x="0" dy="22">Auto-structures complex semester grids, time intervals, batches, sections, and faculty codes.</tspan>
-    </text>
-
-    <!-- Tech Badges -->
-    <g transform="translate(0, 160)">
-      <rect width="78" height="26" rx="13" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.4"/>
-      <text x="39" y="17" fill="#d0d7de" font-family="'SF Mono', Consolas, monospace" font-size="11" text-anchor="middle">Python 3</text>
-
-      <rect x="86" width="75" height="26" rx="13" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.4"/>
-      <text x="123" y="17" fill="#d0d7de" font-family="'SF Mono', Consolas, monospace" font-size="11" text-anchor="middle">pandas</text>
-
-      <rect x="169" width="85" height="26" rx="13" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.4"/>
-      <text x="211" y="17" fill="#d0d7de" font-family="'SF Mono', Consolas, monospace" font-size="11" text-anchor="middle">openpyxl</text>
-
-      <rect x="262" width="105" height="26" rx="13" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.4"/>
-      <text x="314" y="17" fill="#d0d7de" font-family="'SF Mono', Consolas, monospace" font-size="11" text-anchor="middle">JSON Generator</text>
-
-      <rect x="375" width="125" height="26" rx="13" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.4"/>
-      <text x="437" y="17" fill="#d0d7de" font-family="'SF Mono', Consolas, monospace" font-size="11" text-anchor="middle">Granular Filtering</text>
-
-      <rect x="508" width="105" height="26" rx="13" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.4"/>
-      <text x="560" y="17" fill="#d0d7de" font-family="'SF Mono', Consolas, monospace" font-size="11" text-anchor="middle">Multi-Sheet</text>
-    </g>
-
-    <!-- Metrics Bar with Glowing Text -->
-    <g transform="translate(0, 222)" font-family="'SF Mono', Consolas, monospace">
-      <text x="0" y="0" fill="#7d8590" font-size="11">PARSING SPEED</text>
-      <text x="0" y="24" fill="#a78bfa" font-size="18" font-weight="700">&lt; 0.2s</text>
-
-      <text x="130" y="0" fill="#7d8590" font-size="11">ACCURACY</text>
-      <text x="130" y="24" fill="#3ddc84" font-size="18" font-weight="700">100% Lossless</text>
-
-      <text x="260" y="0" fill="#7d8590" font-size="11">SUPPORT</text>
-      <text x="260" y="24" fill="#38bdf8" font-size="18" font-weight="700">Day / Eve / Ramadan</text>
-    </g>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#c9d1d9">
+    <path d="M40 154 l4.5 4.5 l-4.5 4.5 l-4.5 -4.5 z" fill="#a78bfa"/><text x="54" y="162">Multi-sheet workbook &amp; PDF-to-XLSX routine parsing across all sections</text>
+    <path d="M40 180 l4.5 4.5 l-4.5 4.5 l-4.5 -4.5 z" fill="#22d3ee"/><text x="54" y="188">Regex time standardization &amp; automatic metadata extraction (batch, teacher)</text>
+    <path d="M40 206 l4.5 4.5 l-4.5 4.5 l-4.5 -4.5 z" fill="#a78bfa"/><text x="54" y="214">CR info, exam routines, seat plans &amp; faculty directory JSON generators</text>
+    <path d="M40 232 l4.5 4.5 l-4.5 4.5 l-4.5 -4.5 z" fill="#22d3ee"/><text x="54" y="240">Powers DIU Campus Schedule with zero-touch automated routine updates</text>
   </g>
 
-  <!-- Divider -->
-  <rect x="675" y="30" width="1" height="252" fill="#30363d"/>
-
-  <!-- Right: Schedule Matrix / Parser Illustration with Live Data Flow -->
-  <g transform="translate(705, 25)">
-    <rect width="265" height="260" rx="16" fill="url(#scheduleGrad)" stroke="#334155" stroke-width="1.5"/>
-
-    <!-- Window top -->
-    <rect width="265" height="28" rx="16" fill="#1e293b"/>
-    <rect y="16" width="265" height="12" fill="#1e293b"/>
-    <circle cx="16" cy="14" r="4.5" fill="#ff5f56"/>
-    <circle cx="30" cy="14" r="4.5" fill="#ffbd2e"/>
-    <circle cx="44" cy="14" r="4.5" fill="#27c93f"/>
-    <text x="140" y="18" fill="#94a3b8" font-family="'SF Mono', Consolas, monospace" font-size="10" text-anchor="middle">routine_pipeline.py</text>
-
-    <!-- Matrix Rows Simulation -->
-    <g transform="translate(14, 42)" font-family="'SF Mono', Consolas, monospace" font-size="10">
-      <!-- Input Box -->
-      <rect width="237" height="42" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1"/>
-      <text x="12" y="18" fill="#818cf8" font-weight="600">INPUT: workbook.xlsx</text>
-      <text x="12" y="32" fill="#64748b">Batch 44 · Sec D · SE113</text>
-      
-      <!-- Arrow 1 with Flowing Data Packet Animation -->
-      <path d="M 118 48 L 118 64 L 114 60 M 118 64 L 122 60" stroke="#a78bfa" stroke-width="2" stroke-linecap="round"/>
-      <circle cx="118" cy="48" r="2.5" fill="#38bdf8" filter="url(#glowCard)">
-        <animate attributeName="cy" values="48;64;48" dur="1.8s" repeatCount="indefinite"/>
-      </circle>
-
-      <!-- Engine Node with Electric Glow Border -->
-      <g transform="translate(0, 68)">
-        <rect width="237" height="46" rx="8" fill="#1e1b4b" stroke="#818cf8" stroke-width="1.2"/>
-        <rect width="237" height="46" rx="8" fill="none" stroke="#c084fc" stroke-width="1.5" opacity="0.5" filter="url(#glowCard)">
-          <animate attributeName="opacity" values="0.3;0.8;0.3" dur="2s" repeatCount="indefinite"/>
-        </rect>
-        <text x="12" y="18" fill="#c4b5fd" font-weight="600">⚡ Smart Cleaning Engine</text>
-        <text x="12" y="34" fill="#3ddc84">Regex time fix · multi-grid parse</text>
-      </g>
-
-      <!-- Arrow 2 with Flowing Output Packet Animation -->
-      <path d="M 118 120 L 118 136 L 114 132 M 118 136 L 122 132" stroke="#3ddc84" stroke-width="2" stroke-linecap="round"/>
-      <circle cx="118" cy="120" r="2.5" fill="#3ddc84" filter="url(#glowCard)">
-        <animate attributeName="cy" values="120;136;120" dur="1.8s" repeatCount="indefinite"/>
-      </circle>
-
-      <!-- Output JSON Box with Glowing Green Border -->
-      <g transform="translate(0, 140)">
-        <rect width="237" height="58" rx="8" fill="#020617" stroke="#10b981" stroke-width="1.2"/>
-        <rect width="237" height="58" rx="8" fill="none" stroke="#3ddc84" stroke-width="1.2" opacity="0.4" filter="url(#glowCard)">
-          <animate attributeName="opacity" values="0.2;0.6;0.2" dur="2.5s" repeatCount="indefinite"/>
-        </rect>
-        <text x="12" y="18" fill="#34d399" font-weight="600">OUTPUT: routine.json</text>
-        <text x="12" y="34" fill="#94a3b8">{ "batch": 44, "room": "KT-502" }</text>
-        <text x="12" y="48" fill="#64748b">{ "time": "08:30-10:00", ... }</text>
-      </g>
-    </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#d0d7de">
+    <rect x="36" y="262" width="84" height="26" rx="13" fill="#a78bfa" fill-opacity=".1" stroke="#a78bfa" stroke-opacity=".42"/>
+    <text x="78" y="279" text-anchor="middle">Python 3</text>
+    <rect x="128" y="262" width="76" height="26" rx="13" fill="#22d3ee" fill-opacity=".1" stroke="#22d3ee" stroke-opacity=".42"/>
+    <text x="166" y="279" text-anchor="middle">pandas</text>
+    <rect x="212" y="262" width="90" height="26" rx="13" fill="#a78bfa" fill-opacity=".1" stroke="#a78bfa" stroke-opacity=".42"/>
+    <text x="257" y="279" text-anchor="middle">openpyxl</text>
+    <rect x="310" y="262" width="66" height="26" rx="13" fill="#22d3ee" fill-opacity=".1" stroke="#22d3ee" stroke-opacity=".42"/>
+    <text x="343" y="279" text-anchor="middle">JSON</text>
+    <rect x="384" y="262" width="110" height="26" rx="13" fill="#a78bfa" fill-opacity=".1" stroke="#a78bfa" stroke-opacity=".42"/>
+    <text x="439" y="279" text-anchor="middle">Automation</text>
   </g>
+
+  <!-- Stats column -->
+  <rect x="634" y="40" width="1" height="234" fill="#30363d"/>
+  <text x="656" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#7d8590">LATEST</text>
+  <text x="656" y="102" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="800" fill="#a78bfa">v4.0.0</text>
+  <text x="656" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#7d8590">PARSING</text>
+  <text x="656" y="182" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="800" fill="#22d3ee">Lossless</text>
+  <text x="656" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#7d8590">OUTPUT</text>
+  <text x="656" y="262" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="800" fill="#3ddc84">JSON</text>
+
+  <!-- Animated Spreadsheet -> JSON Graphic -->
+  <g transform="translate(822 62)">
+    <rect x="0" y="0" width="144" height="114" rx="12" fill="#0f172a" stroke="#22d3ee" stroke-width="2" stroke-opacity=".75"/>
+    <path d="M0 30 H144 M0 58 H144 M0 86 H144 M44 0 V114" stroke="#22d3ee" stroke-width="1.5" stroke-opacity=".45"/>
+    <g fill="#10b981">
+      <rect x="54" y="10" width="36" height="12" rx="3"><animate attributeName="opacity" values=".25;1;.25" dur="2.2s" repeatCount="indefinite"/></rect>
+      <rect x="96" y="10" width="38" height="12" rx="3"><animate attributeName="opacity" values=".25;1;.25" dur="2.2s" begin=".4s" repeatCount="indefinite"/></rect>
+      <rect x="54" y="38" width="36" height="12" rx="3"><animate attributeName="opacity" values=".25;1;.25" dur="2.2s" begin=".8s" repeatCount="indefinite"/></rect>
+      <rect x="96" y="38" width="38" height="12" rx="3"><animate attributeName="opacity" values=".25;1;.25" dur="2.2s" begin="1.2s" repeatCount="indefinite"/></rect>
+      <rect x="54" y="66" width="36" height="12" rx="3"><animate attributeName="opacity" values=".25;1;.25" dur="2.2s" begin="1.6s" repeatCount="indefinite"/></rect>
+    </g>
+    <path d="M12 15 h22 M12 43 h22 M12 71 h22 M12 99 h22" stroke="#67e8f9" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+
+    <!-- Arrow down -->
+    <path d="M72 122 v20 m-6 -6 l6 6 l6 -6" fill="none" stroke="#a78bfa" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- JSON output pill -->
+    <rect x="8" y="150" width="128" height="44" rx="12" fill="#1e1b4b" stroke="#a78bfa" stroke-width="1.5" stroke-opacity=".8"/>
+    <text x="72" y="177" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#c4b5fd">{ routines.json }</text>
+  </g>
+  <rect x=".75" y=".75" width="998.5" height="310.5" rx="16" fill="none" stroke="#30363d" stroke-width="1.5"/>
 </svg>

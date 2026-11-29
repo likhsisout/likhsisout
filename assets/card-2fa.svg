@@ -1,92 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 272" width="520" height="272">
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="218" viewBox="0 0 490 218" role="img" aria-label="Buffer Authenticator">
   <defs>
-    <!-- Background Tech Gradient -->
-    <linearGradient id="bg_2fa" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="60%" stop-color="#0a0d14"/>
-      <stop offset="100%" stop-color="#06080d"/>
-    </linearGradient>
-
-    <!-- Neon Glow Filter -->
-    <filter id="glow_2fa" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="4" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-
-    <!-- Ambient Corner Blur -->
-    <filter id="ambient_2fa" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="40"/>
-    </filter>
+    <clipPath id="cl_2fa"><rect x=".75" y=".75" width="488.5" height="216.5" rx="16"/></clipPath>
+    <radialGradient id="rg_2fa"><stop offset="0" stop-color="#34d399" stop-opacity=".17"/><stop offset="1" stop-color="#0d1117" stop-opacity="0"/></radialGradient>
   </defs>
-
-  <!-- Outer Card Frame -->
-  <rect x="1" y="1" width="518" height="270" rx="16" fill="url(#bg_2fa)" stroke="#21262d" stroke-width="1.5"/>
-  
-  <!-- Ambient Accent Lighting in Top Right -->
-  <circle cx="450" cy="55" r="90" fill="#38bdf8" fill-opacity="0.07" filter="url(#ambient_2fa)"/>
-
-  <!-- Subtle Breathing Glow Border -->
-  <rect x="1" y="1" width="518" height="270" rx="16" fill="none" stroke="#38bdf8" stroke-width="1.2" opacity="0.25">
-    <animate attributeName="opacity" values="0.15;0.45;0.15" dur="3.5s" repeatCount="indefinite"/>
-  </rect>
-
-  <!-- Top Category Tag with Live Indicator -->
-  <g transform="translate(26, 24)">
-    <rect width="165" height="24" rx="12" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.4"/>
-    <circle cx="14" cy="12" r="3.5" fill="#38bdf8" filter="url(#glow_2fa)">
-      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
-    </circle>
-    <text x="90" y="16" fill="#38bdf8" font-family="'SF Mono', Consolas, monospace" font-size="10.5" font-weight="600" text-anchor="middle">🛡️ SECURITY &amp; 2FA</text>
+  <rect x=".75" y=".75" width="488.5" height="216.5" rx="16" fill="#0d1117"/>
+  <g clip-path="url(#cl_2fa)">
+    <circle cx="430" cy="70" r="190" fill="url(#rg_2fa)"/>
+    <rect x="0" y="0" width="490" height="2.5" fill="#34d399" fill-opacity=".85"/>
   </g>
-
-  <!-- Top Right Animated Badge -->
-  <g transform="translate(426, 24)">
-    <rect width="64" height="64" rx="16" fill="#161b22" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.4"/>
-    <rect width="64" height="64" rx="16" fill="none" stroke="#38bdf8" stroke-width="1.2" opacity="0.3" filter="url(#glow_2fa)">
-      <animate attributeName="opacity" values="0.2;0.65;0.2" dur="2.5s" repeatCount="indefinite"/>
-    </rect>
-    
-    <!-- Clean Security Shield Icon -->
-    <path d="M 32 17 L 46 23 L 46 36 C 46 44 32 50 32 50 C 32 50 18 44 18 36 L 18 23 Z" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linejoin="round"/>
-    <path d="M 32 25 L 32 40" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
-    <circle cx="32" cy="25" r="2.8" fill="#38bdf8" filter="url(#glow_2fa)">
-      <animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/>
-    </circle>
-  </g>
-
-  <!-- Title with Crisp Typography -->
-  <text x="26" y="88" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800" letter-spacing="-0.3">Buffer Authenticator</text>
-
-  <!-- Clear 2-Line Description -->
-  <text x="26" y="118" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="13.5">
-    <tspan x="26" dy="0">Offline, zero-knowledge 2FA code generator extension.</tspan>
-    <tspan x="26" dy="22">Local client encryption powered by WebCrypto API &amp; Manifest V3.</tspan>
-  </text>
-
-  <!-- Badges -->
-  <g transform="translate(26, 178)">
-    <rect x="0" width="95" height="26" rx="13" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-    <text x="47" y="17" fill="#e2e8f0" font-family="'SF Mono', Consolas, monospace" font-size="11" text-anchor="middle">Manifest V3</text>
-    
-    <rect x="103" width="85" height="26" rx="13" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-    <text x="145" y="17" fill="#e2e8f0" font-family="'SF Mono', Consolas, monospace" font-size="11" text-anchor="middle">WebCrypto</text>
-    
-    <rect x="196" width="95" height="26" rx="13" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-    <text x="243" y="17" fill="#e2e8f0" font-family="'SF Mono', Consolas, monospace" font-size="11" text-anchor="middle">TypeScript</text>
-    
-    <rect x="299" width="120" height="26" rx="13" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-    <text x="359" y="17" fill="#e2e8f0" font-family="'SF Mono', Consolas, monospace" font-size="11" text-anchor="middle">Zero-Knowledge</text>
-  </g>
-
-  <!-- Bottom Divider & Action with Animated Arrow -->
-  <line x1="26" y1="226" x2="494" y2="226" stroke="#21262d" stroke-width="1"/>
-  <text x="26" y="248" fill="#64748b" font-family="'SF Mono', Consolas, monospace" font-size="11">github.com/likhsisout/buffer-authenticator</text>
-  
-  <g transform="translate(415, 248)">
-    <text x="0" y="0" fill="#38bdf8" font-family="'SF Mono', Consolas, monospace" font-size="11" font-weight="600">VIEW REPO</text>
-    <text x="72" y="0" fill="#38bdf8" font-family="'SF Mono', Consolas, monospace" font-size="12" font-weight="700">
-      <animateTransform attributeName="transform" type="translate" values="0,0; 4,0; 0,0" dur="1.8s" repeatCount="indefinite"/>
-      →
-    </text>
-  </g>
+  <circle cx="30" cy="36" r="4" fill="#34d399"/>
+  <text x="42" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#34d399" letter-spacing="1">EXTENSION · MV3 · v1.2.2</text>
+  <text x="26" y="82" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#f0f6fc">Buffer Authenticator</text>
+  <text x="26" y="114" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#a8b3bf">100% offline 2FA/TOTP vault with</text>
+  <text x="26" y="135" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#a8b3bf">AES-256-GCM &amp; inline autofill.</text>
+  <rect x="26" y="164" width="100" height="26" rx="13" fill="#34d399" fill-opacity=".1" stroke="#34d399" stroke-opacity=".42"/><text x="76.0" y="181" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#d0d7de">TypeScript</text><rect x="134" y="164" width="92" height="26" rx="13" fill="#34d399" fill-opacity=".1" stroke="#34d399" stroke-opacity=".42"/><text x="180.0" y="181" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#d0d7de">WebCrypto</text><rect x="234" y="164" width="62" height="26" rx="13" fill="#34d399" fill-opacity=".1" stroke="#34d399" stroke-opacity=".42"/><text x="265.0" y="181" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#d0d7de">MV3</text>
+  <g transform="translate(384 42)">
+      <circle cx="42" cy="42" r="32" fill="none" stroke="#10b981" stroke-opacity=".2" stroke-width="5"/>
+      <circle cx="42" cy="42" r="32" fill="none" stroke="#34d399" stroke-width="5" stroke-linecap="round" stroke-dasharray="201" transform="rotate(-90 42 42)">
+        <animate attributeName="stroke-dashoffset" values="0;201" dur="12s" repeatCount="indefinite"/>
+      </circle>
+      <path d="M42 23 l14 5.5 v10 c0 9.5 -6.5 15.5 -14 18 c-7.5 -2.5 -14 -8.5 -14 -18 v-10 z" fill="#10b981" fill-opacity=".16" stroke="#34d399" stroke-width="2.2" stroke-linejoin="round"/>
+      <circle cx="42" cy="39" r="3.6" fill="#34d399"/>
+      <path d="M42 42 v8" stroke="#34d399" stroke-width="2.8" stroke-linecap="round"/>
+    </g>
+  <rect x=".75" y=".75" width="488.5" height="216.5" rx="16" fill="none" stroke="#30363d" stroke-width="1.5"/>
 </svg>

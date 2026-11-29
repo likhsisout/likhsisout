@@ -1,65 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
-  <defs>
-    <linearGradient id="bg_tm" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0e111a"/>
-      <stop offset="100%" stop-color="#07090e"/>
-    </linearGradient>
-    <filter id="glow_tm" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-  </defs>
-
-  <rect x="1" y="1" width="318" height="198" rx="14" fill="url(#bg_tm)" stroke="#1e293b" stroke-width="1.5"/>
-  <rect x="1" y="1" width="318" height="198" rx="14" fill="none" stroke="#38bdf8" stroke-width="1.5" opacity="0.2" filter="url(#glow_tm)">
-    <animate attributeName="opacity" values="0.15;0.5;0.15" dur="3s" repeatCount="indefinite"/>
-  </rect>
-
-  <!-- Tag with Live Dot -->
-  <g transform="translate(18, 16)">
-    <rect width="145" height="20" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.4"/>
-    <circle cx="10" cy="10" r="2.5" fill="#38bdf8" filter="url(#glow_tm)">
-      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
-    </circle>
-    <text x="77" y="14" fill="#38bdf8" font-family="'SF Mono', Consolas, monospace" font-size="9.5" font-weight="600" text-anchor="middle">🛡️ SECURITY &amp; 2FA</text>
-  </g>
-
-  <!-- Top Right Animated Badge -->
-  <g transform="translate(258, 14)">
-    <rect width="44" height="44" rx="12" fill="#161b22" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.4"/>
-    <rect width="44" height="44" rx="12" fill="none" stroke="#38bdf8" stroke-width="1.2" opacity="0.3" filter="url(#glow_tm)">
-      <animate attributeName="opacity" values="0.2;0.65;0.2" dur="2.5s" repeatCount="indefinite"/>
-    </rect>
-    <path d="M 22 12 L 32 16 L 32 25 C 32 30 22 35 22 35 C 22 35 12 30 12 25 L 12 16 Z" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="round"/>
-    <path d="M 22 18 L 22 28" stroke="#38bdf8" stroke-width="1.6" stroke-linecap="round"/>
-    <circle cx="22" cy="18" r="2.2" fill="#38bdf8" filter="url(#glow_tm)">
-      <animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/>
-    </circle>
-  </g>
-
-  <!-- Title -->
-  <text x="18" y="62" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="800">Buffer Authenticator</text>
-
-  <!-- Description -->
-  <text x="18" y="86" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="11.5">
-    <tspan x="18" dy="0">Offline, zero-knowledge 2FA code gener...</tspan>
-  </text>
-
-  <!-- Mini Badges -->
-  <g transform="translate(18, 116)">
-    <rect x="0" width="60" height="20" rx="10" fill="#38bdf8" fill-opacity="0.1" stroke="#38bdf8" stroke-opacity="0.3"/>
-    <text x="30" y="14" fill="#e2e8f0" font-family="'SF Mono', Consolas, monospace" font-size="9.5" text-anchor="middle">Manifest V3</text>
-    <rect x="68" width="50" height="20" rx="10" fill="#38bdf8" fill-opacity="0.1" stroke="#38bdf8" stroke-opacity="0.3"/>
-    <text x="93" y="14" fill="#e2e8f0" font-family="'SF Mono', Consolas, monospace" font-size="9.5" text-anchor="middle">WebCrypto</text>
-  </g>
-
-  <!-- Action with animated arrow -->
-  <line x1="18" y1="152" x2="302" y2="152" stroke="#1e293b" stroke-width="1"/>
-  <g transform="translate(18, 176)">
-    <text x="0" y="0" fill="#38bdf8" font-family="'SF Mono', Consolas, monospace" font-size="10.5" font-weight="600">VIEW REPO</text>
-    <text x="68" y="0" fill="#38bdf8" font-family="'SF Mono', Consolas, monospace" font-size="11" font-weight="700">
-      <animateTransform attributeName="transform" type="translate" values="0,0; 4,0; 0,0" dur="1.8s" repeatCount="indefinite"/>
-      →
-    </text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="168" viewBox="0 0 600 168" role="img" aria-label="Buffer Authenticator">
+  <rect x=".75" y=".75" width="598.5" height="166.5" rx="16" fill="#0d1117"/>
+  <rect x="0" y="0" width="600" height="2.5" rx="2" fill="#34d399" fill-opacity=".85"/>
+  <text x="26" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#34d399">EXTENSION · MV3 · v1.2.2</text>
+  <text x="26" y="68" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#f0f6fc">Buffer Authenticator</text>
+  <text x="26" y="96" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" fill="#a8b3bf">100% offline 2FA/TOTP vault with AES-256-GCM &amp; inline autofill.</text>
+  <rect x="26" y="118" width="112" height="28" rx="14" fill="#34d399" fill-opacity=".1" stroke="#34d399" stroke-opacity=".42"/><text x="82.0" y="136" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#d0d7de">TypeScript</text><rect x="146" y="118" width="103" height="28" rx="14" fill="#34d399" fill-opacity=".1" stroke="#34d399" stroke-opacity=".42"/><text x="197.5" y="136" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#d0d7de">WebCrypto</text><rect x="257" y="118" width="68" height="28" rx="14" fill="#34d399" fill-opacity=".1" stroke="#34d399" stroke-opacity=".42"/><text x="291.0" y="136" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#d0d7de">MV3</text>
+  <g transform="translate(115 -6) scale(0.9)"><g transform="translate(384 42)">
+      <circle cx="42" cy="42" r="32" fill="none" stroke="#10b981" stroke-opacity=".2" stroke-width="5"/>
+      <circle cx="42" cy="42" r="32" fill="none" stroke="#34d399" stroke-width="5" stroke-linecap="round" stroke-dasharray="201" transform="rotate(-90 42 42)">
+        <animate attributeName="stroke-dashoffset" values="0;201" dur="12s" repeatCount="indefinite"/>
+      </circle>
+      <path d="M42 23 l14 5.5 v10 c0 9.5 -6.5 15.5 -14 18 c-7.5 -2.5 -14 -8.5 -14 -18 v-10 z" fill="#10b981" fill-opacity=".16" stroke="#34d399" stroke-width="2.2" stroke-linejoin="round"/>
+      <circle cx="42" cy="39" r="3.6" fill="#34d399"/>
+      <path d="M42 42 v8" stroke="#34d399" stroke-width="2.8" stroke-linecap="round"/>
+    </g></g>
+  <rect x=".75" y=".75" width="598.5" height="166.5" rx="16" fill="none" stroke="#30363d" stroke-width="1.5"/>
 </svg>
