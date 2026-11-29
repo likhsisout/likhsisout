@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="210" viewBox="0 0 490 210" role="img" aria-label="Watcher">
+  <defs>
+    <clipPath id="cl_watcher"><rect x=".75" y=".75" width="488.5" height="208.5" rx="16"/></clipPath>
+    <radialGradient id="rg_watcher"><stop offset="0" stop-color="#38bdf8" stop-opacity=".16"/><stop offset="1" stop-color="#0d1117" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x=".75" y=".75" width="488.5" height="208.5" rx="16" fill="#0d1117"/>
+  <g clip-path="url(#cl_watcher)">
+    <circle cx="430" cy="40" r="190" fill="url(#rg_watcher)"/>
+    <rect x="0" y="0" width="490" height="2.5" fill="#38bdf8" fill-opacity=".8"/>
+  </g>
+  <circle cx="30" cy="36" r="4" fill="#38bdf8"/>
+  <text x="42" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#38bdf8" letter-spacing="1">FLUTTER · v4.3.2</text>
+  <text x="26" y="80" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#f0f6fc">Watcher</text>
+  <text x="26" y="112" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#a8b3bf">Offline-first movie &amp; series tracker with TMDB/OMDb &amp; Drive backup.</text>
+  <rect x="26" y="156" width="76" height="26" rx="13" fill="#38bdf8" fill-opacity=".1" stroke="#38bdf8" stroke-opacity=".42"/><text x="64.0" y="173" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#d0d7de">Flutter</text><rect x="110" y="156" width="58" height="26" rx="13" fill="#38bdf8" fill-opacity=".1" stroke="#38bdf8" stroke-opacity=".42"/><text x="139.0" y="173" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#d0d7de">Dart</text><rect x="176" y="156" width="58" height="26" rx="13" fill="#38bdf8" fill-opacity=".1" stroke="#38bdf8" stroke-opacity=".42"/><text x="205.0" y="173" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#d0d7de">TMDB</text><rect x="242" y="156" width="100" height="26" rx="13" fill="#38bdf8" fill-opacity=".1" stroke="#38bdf8" stroke-opacity=".42"/><text x="292.0" y="173" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#d0d7de">Drive Sync</text>
+  <rect x=".75" y=".75" width="488.5" height="208.5" rx="16" fill="none" stroke="#30363d" stroke-width="1.5"/>
+</svg>

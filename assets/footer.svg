@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="120" viewBox="0 0 1000 120" role="img" aria-label="$ exit — thanks for stopping by, see you in the next build.">
+  <rect x=".75" y=".75" width="998.5" height="118.5" rx="14" fill="#0d1117"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5">
+    <text x="30" y="42" fill="#3ddc84">❯ <tspan fill="#c9d1d9">exit</tspan></text>
+    <text x="30" y="68" fill="#8b949e">logout · saving session... <tspan fill="#3ddc84">completed</tspan>.</text>
+    <text x="30" y="94" fill="#ff6ac1">✦ <tspan fill="#f0f6fc">thanks for stopping by</tspan> <tspan fill="#8b949e">—</tspan> <tspan fill="#3ddc84">see you in the next build.</tspan></text>
+  </g>
+  <text x="970" y="42" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#3ddc84">likhon</text>
+  <text x="970" y="94" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#6e7681">[process completed]</text>
+  <rect x=".75" y=".75" width="998.5" height="118.5" rx="14" fill="none" stroke="#30363d" stroke-width="1.5"/>
+</svg>
